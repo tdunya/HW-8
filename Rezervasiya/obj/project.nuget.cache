@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "Z/e1xeE6qnA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\user1\\source\\repos\\Rezervasiya\\Rezervasiya\\Rezervasiya.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\user1\\.nuget\\packages\\system.configuration.configurationmanager\\10.0.6\\system.configuration.configurationmanager.10.0.6.nupkg.sha512",
+    "C:\\Users\\user1\\.nuget\\packages\\system.data.oledb\\10.0.6\\system.data.oledb.10.0.6.nupkg.sha512",
+    "C:\\Users\\user1\\.nuget\\packages\\system.diagnostics.eventlog\\10.0.6\\system.diagnostics.eventlog.10.0.6.nupkg.sha512",
+    "C:\\Users\\user1\\.nuget\\packages\\system.diagnostics.performancecounter\\10.0.6\\system.diagnostics.performancecounter.10.0.6.nupkg.sha512",
+    "C:\\Users\\user1\\.nuget\\packages\\system.security.cryptography.protecteddata\\10.0.6\\system.security.cryptography.protecteddata.10.0.6.nupkg.sha512",
+    "C:\\Users\\user1\\.nuget\\packages\\system.threading.accesscontrol\\10.0.6\\system.threading.accesscontrol.10.0.6.nupkg.sha512"
+  ],
+  "logs": []
+}
